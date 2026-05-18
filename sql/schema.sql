@@ -35,6 +35,10 @@ CREATE TABLE sessions (
 );
 
 -- Largest write-heavy table: partitioned by created_at so time-window analytics can prune old partitions.
+-- Largest write-heavy table: partitioned by created_at so time-window analytics can prune old partitions.
+-- Largest write-heavy table: partitioned by created_at so time-window analytics can prune old partitions.
+-- Largest write-heavy table: partitioned by created_at so time-window analytics can prune old partitions.
+
 CREATE TABLE events (
   event_id UUID DEFAULT gen_random_uuid(),
   tenant_id UUID NOT NULL REFERENCES tenants(tenant_id) ON DELETE CASCADE,
